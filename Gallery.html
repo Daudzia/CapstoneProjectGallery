@@ -1,0 +1,86 @@
+<html>
+    <head>
+        <title>My Gallery</title>
+        <style>
+
+body{
+
+background-color: #deb878;
+
+}
+
+h1{
+
+text-align: center;
+
+text-decoration: underline;
+
+text-transform: capitalize;
+
+}
+
+.carousel-container {
+
+display: flex;
+
+justify-content: center;
+
+align-items: center;
+
+height: 300px; /* Adjust based on your image height */
+
+
+}
+
+/* Hide all slides by default */
+
+.myslides {
+
+display: none;
+
+max-height: 100%; /* Ensure images fit within container */
+
+max-width: 100%;
+
+}
+        .topnav{
+            overflow: hidden;
+            background-color: #333;
+        }
+        .topnav a{
+            float: left;
+            color: deeppink;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+            font-size: 17px;
+        }
+        .topnav a:hover{
+            background-color: blueviolet;
+            color: deepskyblue;
+        }
+        .topnav a.active{
+            background-color: yellowgreen;
+            color: darkcyan;
+        }
+
+
+</style>
+    </head>
+    <body>
+        <div class="topnav">
+        <a href="Index.html">Home</a>
+        <a href="Projects.html">Projects</a>
+        <a href="Skills.html">Skills</a>
+        <a href="Gallery.html" class="active">Gallery</a>
+        <a href="ContactMe.html">Contact Me</a>
+        </div><br><br>
+        <h1>My Favourite places</h1>
+        <div class="carousel-container">
+            <img src="Turkey.jpeg" alt="Slide 1" class="myslides" height="300" width="300">
+            <img src="Italy.jpeg" alt="Slide 2" class="myslides" height="300" width="300">
+            <img src="Switzerland.jpeg" alt="Slide 3" class="myslides" height="300" width="300">
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
